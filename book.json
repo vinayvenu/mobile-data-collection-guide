@@ -1,0 +1,37 @@
+{
+  "title": "Mobile Data Collection Guide",
+  "description": "A comprehensive guide to mobile data collection methods, tools, and best practices",
+  "author": "Vinay",
+  "language": "en",
+  "gitbook": ">=3.0.0",
+  "plugins": [
+    "search",
+    "sharing",
+    "fontsettings",
+    "theme-default"
+  ],
+  "pluginsConfig": {
+    "sharing": {
+      "facebook": true,
+      "twitter": true,
+      "google": true,
+      "linkedin": true,
+      "weibo": false,
+      "instapaper": false,
+      "vk": false,
+      "all": ["facebook", "google", "twitter", "linkedin"]
+    }
+  },
+  "pdf": {
+    "pageNumbers": true,
+    "fontSize": 12,
+    "fontFamily": "Arial",
+    "paperSize": "a4",
+    "margin": {
+      "right": 62,
+      "left": 62,
+      "top": 56,
+      "bottom": 56
+    }
+  }
+}
